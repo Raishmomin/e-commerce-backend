@@ -1,5 +1,5 @@
 import { Router } from "express";
-import userRoutes from "./user.routes.ts";
+import userRoutes from "./User/user.routes.ts";
 
 const router = Router();
 
